@@ -35,5 +35,5 @@ Resultado
 
 <hr>
 Próxima Página:
-<a href="">Banner</a>
+<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Banner">Banner</a>
 
