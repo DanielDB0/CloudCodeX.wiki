@@ -26,4 +26,4 @@ style.css
 
 <hr>
 Próxima página:
-[text](url)
+https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o
