@@ -27,4 +27,4 @@ style.css
 <hr>
 Próxima página: 
 <br>
-[Navegação](https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o)
+<a href= "https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o">Navegação</a>
