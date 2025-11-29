@@ -10,3 +10,20 @@ Aqui está o código html da nossa inicialização.
 <br>
 
 * Aqui definimos o html, declaramos a linguagem para o navegador, buscamos os arquivos de CSS, nomeamos com o título da Página e adicionamos a identificação e ajuste da largura do dispositivo.
+
+
+<hr>
+
+style.css
+<br><br>
+<img width="1255" height="374" alt="image" src="https://github.com/user-attachments/assets/49802bdf-71ab-49f9-a48e-25eb81881782" />
+<br><br>
+
+* importando fontes utilizadas do googleapis.
+* Removendo paddings e margins padrão dos navegadores.
+* definindo a cor padrão dos textos da página.
+* adicionando transição suave aos rolamentos do click da nav.
+
+<hr>
+Próxima página:
+[text](url)
