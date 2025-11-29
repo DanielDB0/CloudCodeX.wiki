@@ -29,4 +29,4 @@ Resultado:
 <hr>
 Próxima Página:
 <br>
-<a href="">Sobre</a>
+<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Sobre">Sobre</a>
