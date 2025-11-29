@@ -26,3 +26,10 @@ Aqui está o código html da nossa navegação.
 * No "#LogoTipo" definimos seu tamanho e posição em relação a parte interna do header.
 * na "#navegacao" definimos sua altura, seus espaçamentos internos e a disposição dos seus elementos internos entre si.
 * em "btnNav" e "btnNav a" ajustamos os itens removendo os estilos padrão da "li" e do "a", definimos os espaçamentos internos, e a cor, tamanho e fonte do texto.
+
+<hr>
+Resultado
+<br><br>
+
+<img width="1893" height="91" alt="image" src="https://github.com/user-attachments/assets/1606b735-6989-49e5-999b-101ffcddbca1" />
+
