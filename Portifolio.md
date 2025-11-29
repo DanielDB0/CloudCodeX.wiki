@@ -62,3 +62,14 @@ Resultado:
 ***
 Próxima Página: 
 <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Equipe">Equipe</a>
+
+<br><br>
+Páginas:<br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Home">Home</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Inicializa%C3%A7%C3%A3o">Início</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o">Navegação</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Banner">Banner</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Sobre">Sobre</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Portifolio">Página Atual</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Equipe">Equipe</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Contato">Contato</a><br>
