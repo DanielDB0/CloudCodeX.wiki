@@ -31,5 +31,9 @@ Aqui está o código html da nossa navegação.
 Resultado
 <br><br>
 
-<img width="1893" height="91" alt="image" src="https://github.com/user-attachments/assets/1606b735-6989-49e5-999b-101ffcddbca1" />
+<img width="1889" height="69" alt="image" src="https://github.com/user-attachments/assets/526710f7-ff01-473e-b385-ad6d613f592f" />
+
+<hr>
+Próxima Página:
+<a href="">Banner</a>
 
