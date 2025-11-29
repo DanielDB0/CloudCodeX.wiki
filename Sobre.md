@@ -115,5 +115,12 @@ script.js
 * executam o observador passando o elemento desejado como parametro para que ele possa tratar como "entry".
 
 ***
+Resultado:
+
+<img width="1879" height="906" alt="image" src="https://github.com/user-attachments/assets/d3ac1234-04f5-48e8-8b4b-03c1aaa8587b" />
+<img width="1886" height="983" alt="image" src="https://github.com/user-attachments/assets/63ec51da-def6-4da1-ade1-b23d22bea3be" />
+<img width="1885" height="981" alt="image" src="https://github.com/user-attachments/assets/d48f4487-bbf6-4ddf-bc36-8842646dd2a7" />
+
+***
 Próxima Página: 
 <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Portifolio">Portifolio</a>
