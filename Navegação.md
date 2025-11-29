@@ -19,9 +19,10 @@ style.css
 Aqui está o código html da nossa navegação.
 <br><br>
 
-<img width="729" height="861" alt="image" src="https://github.com/user-attachments/assets/bbbff807-02e9-4a70-bc0f-7760644f76ff" />
+<img width="929" height="800" alt="image" src="https://github.com/user-attachments/assets/b4a59b6b-0b2e-46e1-8858-dc14ff053f27" />
 <br><br>
 
 * Na estilização do "header" definimos a cor de fundo, a largura, a disposição dos elementos internos entre si, a altura, fixamos esta e colocamos ela na maior posição que temos na pagina para garantir que sempre estará a frente dos demais elementos.
 * No "#LogoTipo" definimos seu tamanho e posição em relação a parte interna do header.
 * na "#navegacao" definimos sua altura, seus espaçamentos internos e a disposição dos seus elementos internos entre si.
+* em "btnNav" e "btnNav a" ajustamos os itens removendo os estilos padrão da "li" e do "a", definimos os espaçamentos internos, e a cor, tamanho e fonte do texto.
