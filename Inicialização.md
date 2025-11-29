@@ -31,11 +31,11 @@ Próxima página:
 
 <br><br>
 Páginas:<br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Home">Home</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Inicializa%C3%A7%C3%A3o">Página Atual</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o">Navegação</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Banner">Banner</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Sobre">Sobre</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Portifolio">Portifolio</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Equipe">Equipe</a><br>
-<a href="https://github.com/DanielDB0/CloudCodeX/wiki/Contato">Contato</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Home">Home</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Inicializa%C3%A7%C3%A3o">Página Atual</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o">Navegação</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Banner">Banner</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Sobre">Sobre</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Portifolio">Portifolio</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Equipe">Equipe</a><br>
+* <a href="https://github.com/DanielDB0/CloudCodeX/wiki/Contato">Contato</a><br>
