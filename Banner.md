@@ -22,7 +22,7 @@ style.css
 <hr>
 Resultado:
 <br><br>
-<img width="1888" height="986" alt="image" src="https://github.com/user-attachments/assets/cebb5bec-c482-423e-acc2-130e4c69a3f5" />
+<img width="1284" height="720" alt="image" src="https://github.com/user-attachments/assets/cebb5bec-c482-423e-acc2-130e4c69a3f5" />
 
 <hr>
 Próxima Página:
