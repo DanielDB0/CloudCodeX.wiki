@@ -25,5 +25,6 @@ style.css
 * adicionando transição suave aos rolamentos do click da nav.
 
 <hr>
-Próxima página:
-https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o
+Próxima página: 
+<br>
+[Navegação](https://github.com/DanielDB0/CloudCodeX/wiki/Navega%C3%A7%C3%A3o)
